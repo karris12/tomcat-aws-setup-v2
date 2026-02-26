@@ -1,0 +1,12 @@
+# Sensitive files
+*.pem
+*.key
+.env
+*.log
+
+# Tomcat runtime
+*.pid
+
+# OS files
+.DS_Store
+Thumbs.db
